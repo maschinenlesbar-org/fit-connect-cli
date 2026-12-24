@@ -146,7 +146,7 @@ design (offset, limit). Each page is a request, named in the result's `source`.
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/fit-connect-cli/blob/main/LICENSING.md)).
 Data: the routing data is FITKO's FIT-Connect Routingdienst, largely resolved from the federal
 and state service catalogues (PVOG, XZuFi), and no open-data licence is declared for it: its use
