@@ -1,0 +1,15 @@
+{
+  "repo": "fit-connect-cli",
+  "bin": "fit-connect",
+  "example": "fit-connect areas Hanau",
+  "de": {
+    "title": "Welche Behörde wofür zuständig ist",
+    "by": "FITKO",
+    "text": "`fit-connect` findet die Behörde, die an einem Ort für eine Verwaltungsleistung zuständig ist. Es kennt nur Behörden, die bei FIT-Connect eingetragen sind."
+  },
+  "en": {
+    "title": "Which authority is responsible for what",
+    "by": "FITKO",
+    "text": "`fit-connect` finds the authority that is responsible for a public service in a place. It only knows authorities registered with FIT-Connect."
+  }
+}
